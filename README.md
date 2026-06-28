@@ -1,16 +1,37 @@
-## Hi there 👋
+## Hi, I'm Arnab
 
-<!--
-**arnie41178/arnie41178** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Director of Product specializing in AI-native products, agentic systems, and product-led growth.
 
-Here are some ideas to get you started:
+Currently: Product Lead at **Alucify** - building an AI context engine for enterprise software development, with traction at Salesforce and Airbnb.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+
+| Repo | What It Is |
+|------|-----------|
+| [context-engine-view](https://github.com/arnie41178/context-engine-view) | Semantic context graph UI for navigating complex enterprise codebases with structured, cited answers |
+| [vs-extension-semantic-panel](https://github.com/arnie41178/vs-extension-semantic-panel) | VS Code extension surfacing AI-powered semantic context for developers in large codebases |
+| [conversation-intelligence-platform](https://github.com/arnie41178/conversation-intelligence-platform) | AI platform for extracting structured insights from customer conversations |
+| [nutgraf](https://github.com/arnie41178/nutgraf) | Flask app using LLMs to distill long articles into punchy, actionable summaries |
+| [obsidian-task-manager](https://github.com/arnie41178/obsidian-task-manager) | AI-powered task management built with Claude Code and Obsidian |
+
+## Background
+
+- 15+ years in product; 10+ years leading PM teams across consumer, B2B, and enterprise
+- AVP Product at CaaStle - $100M B2B2C platform, 100+ enterprise retailers including Ralph Lauren and Bloomingdale's
+- Built a 0-to-1 subscription platform at Gwynnie Bee from 0 to 5M users and $40M ARR
+- Hands-on with modern AI systems: RAG pipelines, eval frameworks, multi-agent orchestration, semantic graphs
+- MBA, IIM Lucknow - MTech CS, IIT Kharagpur
+
+## AI Systems I've Shipped
+
+- Multi-agent orchestration system with 5-6 specialized agents analyzing 300+ file enterprise codebases
+- Production eval pipeline using embeddings and LLM-as-judge - improved precision from 58% to 87%
+- Semantic context graph with MCP API layer as the foundation for agentic dev workflows
+- GenAI discovery with semantic search and LLM-driven recommendations - 300% conversion lift, $3M ARR
+- Agentic merchandising replacing manual ops - 30x efficiency, $2.3M cost savings, Ralph Lauren account grew to $12M ARR
+
+---
+
+Open to Director/VP Product at AI-native startups (Series A-C, West Coast preferred)
+
+Cupertino, CA - arnie41178@gmail.com
