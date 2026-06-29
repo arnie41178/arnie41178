@@ -11,8 +11,8 @@ Currently: Product Lead at **Alucify** - building an AI context engine for enter
 | [context-engine-view](https://github.com/arnie41178/context-engine-view) | Semantic context graph UI for navigating complex enterprise codebases with structured, cited answers |
 | [vs-extension-semantic-panel](https://github.com/arnie41178/vs-extension-semantic-panel) | VS Code extension surfacing AI-powered semantic context for developers in large codebases |
 | [conversation-intelligence-platform](https://github.com/arnie41178/conversation-intelligence-platform) | AI platform for extracting structured insights from customer conversations |
-| [nutgraf](https://github.com/arnie41178/nutgraf) | Flask app using LLMs to distill long articles into punchy, actionable summaries |
-| [obsidian-task-manager](https://github.com/arnie41178/obsidian-task-manager) | AI-powered task management built with Claude Code and Obsidian |
+| [ conversational-commerce-stylist](https://github.com/arnie41178/conversational-commerce-stylist) | Grounded multi-turn conversational commerce / personal styling agent |
+| [multi-agent-router](https://github.com/arnie41178/multi-agent-router) | Production-pattern multi-agent conversational router |
 
 ## Background
 
@@ -32,6 +32,6 @@ Currently: Product Lead at **Alucify** - building an AI context engine for enter
 
 ---
 
-Open to Director/VP Product at AI-native startups (Series A-C, West Coast preferred)
+Open to Senior-IC PM at AI-native startups (Series A-C, West Coast preferred)
 
 Cupertino, CA - arnie41178@gmail.com
